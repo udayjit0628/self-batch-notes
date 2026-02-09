@@ -1,0 +1,301 @@
+Q.1)Can you explain a CICD pipeline you worked on and you role on it? 
+
+I worked on creating and maintaining jenkins CI/CD pipelive using jinkins  
+file we use declaretive pipeline where jenkins checked out code from github,  
+run maven builds, created Docker images, and automated deployments. 
+My role  was to manage pipeline stages, fix bild failures and support deployments. 
+
+Q.2) ap-south-1 is this region or zone? 
+
+ap-south-1 region ap-south-la zone 
+
+Q.3) How to create EC2 instance? 
+
+To create an EC2 instance using terraform. first i configure the AWS provider 
+with required region. Then i write terraform configuration  using the AWS instance  
+resource where i defined thecthe AMI ID, instance type, keypair and security group. 
+After that i run terraform-init to initialize terraform, terraform-plan to verify  
+changes and terraform apply to create the EC2 instance automatically. 
+
+Q.4) can We use same password, linux, ubunty, windows? 
+
+yes, you can use the same password on ubuntu or any other Linux system. 
+
+Q.5) What is kernal? 
+Linux kernel is the core part of os. it establishes Communication between device and software. 
+
+Q.6) Tell me any 10 linux command? 
+
+1)df -h of command is used to disk space 
+2)du disk usage 
+3)top (cmd is used to monitor real time system performance 
+4)user add create user 
+5)zcat cmd is use to show the zipfile 
+6)touch cmd create a file  
+7)sudo -i cmd is use to login with root user  
+8)ls- a cmd is show the hidden file 
+9)catfile - cmd show the file 
+10)ifconfig cmd show the ubuntu ip address 
+
+Q.7) How do you check if there are any packages available for update? 
+
+sudo yum check-update this cnd used to check any update. 
+
+Q.8) whenever Permission? I create a file, whot are it's 
+
+The permission is chmod-644  
+
+ Q.wheever I create folder what are its permission? 
+
+The permission is 755 Chmod 
+
+Q.10) what is inode? 
+
+Inode is a data structure that holds metadata. 
+
+Q.11 How to read zip file 
+
+zcat filename 
+
+Q.12) How to transfer Ec2 instance from one region to another region? 
+
+Through AMI images we can transfer EC2 instance one region to another region. 
+
+Q.13) How to recover your key file? 
+
+We can create an AMI from an existing Ec2 instance. and while launching an new  
+Ec2 instance from that AMI, we get option to configure a new key pair for the  
+new Ec2 instance 
+
+Q.14) What if I'm going to delete this Ec2 instance?  
+
+No impact on the AMI 
+
+Q.15) How many region you have work? 
+
+I have work on two region. 
+
+Q.16) 2/2 check ? 
+
+1)System status check eg. (power failure, net. felure). 
+2)instance status check 
+
+Q.17) which EC2 machine does your organization use? 
+
+There is not anything specific, it depends on what your use case is t2, t3, micro M5. 
+
+Q.18) Can we keep the bucket name the sume? 
+
+Bucket name can not be the same they must be globally unique. 
+
+Q.19) How to create any resource, 
+
+we can create any resource using terraform. 
+
+Q.20) On which server you have worked on ? 
+
+I'm working on ubuntu 20 and windows server 2019. 
+
+Q.21) what is AMI ? 
+
+1)Using AMI, we can also create a Golden image 
+2)Even if the keypair gets mis matched we Can use the AMI to create a new EC2 instance. 
+
+Q.22) Diff between Security Group of NACL 
+
+Security 
+
+i) It support only allows rules 
+ii) In security group, we operate at instance level. 
+iii) We can not block. Specific IP address using SGS 
+
+NACL 
+
+1)It support allow rules and deny rules 
+2)In NACL, we operate at subnet level. 
+3) We can block specific IP address using NACL. 
+
+Q.23) what is Gitbranching Strategy? 
+
+Branch providing isolation for your changes feature development anything. 
+
+1)We are not allowing any developer to do directly changes in main or master branch. 
+2)We are following 4-eye principal while merging code changes. 
+
+Q.24) what is Gitinit command? 
+
+The gitinit cond create a new repository it can be use to convert an folder 
+to a empty git repo. 
+
+Q.25)Git pull vs Git fetch? 
+
+Git fetch 
+
+1)git fetch cmd fetches all the changes from the remote repo the local repo without 
+bringing the changes in to the working directory. 
+
+Git pull 
+
+2)git pull on other hand  bring the copy of the remote directory changes in to working directory. 
+
+Q.26) Maven Goal | Maven Lifecycle:- 
+
+1) validate - validation of project if every thing is Correct and all necessary information available. 
+2) Compile - Compile the source code project. 
+3) Test - Test the compile code using suitable unit testing framwork 
+4) Package-Take the compile code and package it in its. distributable formate like JAR, AWAR and EAR 
+5) verify - Run any check of on result of integration test vensure ensure quality criteria. 
+6) Install-Install packages into local repo for use as dependancy in other project locally. 
+7) Deploy - Done the build envoirnment copies the final package to the remote  
+repo for sharing with another developers and project.  
+
+Q.27) Ansible soles ? 
+
+- Roles are predifine directory structure that we can raise 
+- Breaking large plays into multiple files. 
+- Roles are not playbook. 
+- roles are small function which can be independently work. 
+
+Q.28)what is FROM cmd? 
+
+Every dockers file starts with the FROM Cmd for base image. 
+
+Q.29) Continuous integration  
+
+CI involves the automated integration of code changes in to a shared repository 
+multiple times a day. 
+
+Primary goal of CI are. 
+
+> Frequent Code integration 
+> Automoted buid and test 
+>  Early detection of issue. 
+
+Tools like Jenknis Travis CI, circle CI and Gitlab 
+
+Q. Continuous Deployment:- 
+
+CD refers to the automoted process of deploying code changes to 
+production envoirnments. its include continuous deployment  
+
+Tools like ks8, Docker, Ansible and various Cloud base platform. 
+
+Q.31) what is statefile
+
+The terraform state file by default is name as terraform.tfstate and is held in the same 
+directory where terraform is sun. It is created.after running terraform apply. The actual  
+content of this file is a JSON formatted mapping of Resources that is defined in the contiguration. 
+
+Q.32) What are the plugins that you used in jenkins? 
+
+thin backup plugins for backup, ant, gradle, maven etc. 
+
+Q.33) What is subnet? 
+
+Subnet is a portion of an IP network defined by subnet mask 
+
+Q.34) Public Subnet? 
+
+If a subnet traffic is souted an internet getway the subnet is known as public subnet. 
+
+Q. Private Subnet? 
+
+  If subnet does not have a route to the internet getway. the subnet is known as private subnet. 
+
+Q.35)Internet Getway (IGW):- 
+
+An internet getway is a virtual router that connects a VPC to the internet. 
+
+i) Default VPC is already attach with an IGW. 
+ii) Ensure that your subnet route table Points to the internet getway. 
+
+Q.36) NAT Getway (Network Address Translation):- 
+
+ you are charged for creating and using NAT gateway in your account. 
+
+i) No need to assign public IP address to your private instance. 
+ii)you must also specify Elastic IP address assocciate with NAT getway when you crede it. 
+
+  
+
+*************AWS STORAGE**************** 
+
+  
+
+1)S3 - Simple Storage Service. 
+2)EFS (Elastic File sharing /service/system) 
+3) Glacier 
+4) Snowball 
+5) EBS (Elastic Block Storage) 
+6 Instance Storage.  
+
+1)Amazon S3 Standard :- 
+
+i)Durability-99.99999999999% 
+ii) Aavailibility-99.99% 
+iii)Support SSL 
+
+2) Amazon S3-IA( infrequntly Access)  
+
+i) Date that is deleted from S3 within 30 days will be charged for a full 30 days. 
+ii) Aavailibility -99.9% 
+iii) Support for SSL.  
+
+3 Amazon S3 Intelligent Tiering:  
+
+ⅰ) Object less than 128 KB can not move to IA. 
+ii) Durability-99.99999999999% 
+iii) Availability -99.9% 
+iv) Same low latency and high performance of S3-std 
+
+4) Amazon One-Zone IA: 
+
+i)Data store in Single Az. 
+ii)Durability - 99.999999999999% 
+iii)Aavalibility - 99.5%. 
+
+5) Amazon S3 Glacier :- 
+
+i)S3 glacier provides 3 retrival options from few minutes to hours 
+ii)Support for SSL 
+iii) s3 glacier is a secure durable low cost storage. 
+
+ Q. single time me s3 bucket me kitna object create kr sakte ho? 
+
+5 tb ka 
+
+Q. Bucket ka Capacity kitna hai? 
+
+Unlimited capacity hai 
+
+Q. Retain kitna data kr sakte ho? 
+
+Retain data from long period. eg, 5, 10, 15 years. 
+
+Q.S3 bucket: used to you can host static website 
+
+Q.EBS -(Elastic Block Storage) 
+
+i) EBS is easy to use, scalable 
+ii)High performance 
+iii)EBS volume is persistance storage  
+
+ * Instance Storage :- 
+
+1) Ephermeral storage  
+2) Non- persistence  
+3) Same hardware hypervisor 
+
+*Types of EBS volume :- 
+
+1) SSD Backed valume (Solid state disk) 
+ii) HDD Backed volume (Hard Drive Disk)  
+3) Magnatic Standard 
+
+EFS :- 
+
+1)you can add this storage to multiple EC2 (Linux) at single time. 
+2) Linux EC2 
+3) NFS 
+
+ 
