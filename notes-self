@@ -26,16 +26,16 @@ Linux kernel is the core part of os. it establishes Communication between device
 
 Q.6) Tell me any 10 linux command? 
 
-1)df -h of command is used to disk space 
+1)df -h this command is used to disk space 
 2)du disk usage 
 3)top (cmd is used to monitor real time system performance 
-4)user add create user 
+4)user add cmd is used to create user 
 5)zcat cmd is use to show the zipfile 
-6)touch cmd create a file  
+6)touch cmd is used to create a file  
 7)sudo -i cmd is use to login with root user  
-8)ls- a cmd is show the hidden file 
-9)catfile - cmd show the file 
-10)ifconfig cmd show the ubuntu ip address 
+8)ls -a cmd is is used to show the hidden file 
+9)catfile - cmd is used to show the file 
+10)ifconfig cmd is used to show the ubuntu ip address 
 
 Q.7) How do you check if there are any packages available for update? 
 
