@@ -183,7 +183,7 @@ Tools like ks8, Docker, Ansible and various Cloud base platform.
 Q.31) what is statefile
 
 The terraform state file by default is name as terraform.tfstate and is held in the same 
-directory where terraform is sun. It is created.after running terraform apply. The actual  
+directory where terraform is run. It is created.after running terraform apply. The actual  
 content of this file is a JSON formatted mapping of Resources that is defined in the contiguration. 
 
 Q.32) What are the plugins that you used in jenkins? 
